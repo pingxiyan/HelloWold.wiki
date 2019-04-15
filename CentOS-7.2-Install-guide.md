@@ -1,4 +1,6 @@
 CenOS 安装成功后，很多东西都没有也不能上网，也没有图形界面；# 
+## dd make usb installer.
+    $ sudo dd bs=4M if=*.iso of=/dev/sdc1
 
 ## 1.上网：确保网线通
 运行：dhclient，自动分配ip地址
