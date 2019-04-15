@@ -64,3 +64,7 @@ $ sudo startx
 
 ## 8. 如果如果用ssh连接到linux，说明linux系统中没有安装openssh-server
 	ubuntu: $ sudo apt-get install openssh-server
+
+## 9. Can't mount windows format usb. tip: mount: unknown filesystem type 'ntfs'
+    $ yum install epel-release -y
+    $ yum install ntfs-3g -y
