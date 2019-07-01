@@ -6,6 +6,8 @@ CentOS 安装成功后，很多东西都没有也不能上网，也没有图形�
 
 ## 1.上网：确保网线通
 运行：dhclient，自动分配ip地址
+设置：系统启动后，直接分配ip。打开文件：/etc/sysconfig/network-scripts/ifcfg-xxxx, 设置：ONBOOT=yes。
+
 ## 2.设置代理
 /etc/yum.conf<br>
 添加代理：proxy=http://username:password@yourproxy:8080/ <br>
